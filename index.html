@@ -630,7 +630,7 @@ function launchAuth() {
     return;
   }
   const scope = encodeURIComponent('https://www.googleapis.com/auth/gmail.readonly https://www.googleapis.com/auth/userinfo.email');
-  const redirect = encodeURIComponent(window.location.origin + window.location.pathname);
+  const redirect = encodeURIComponent('https://kaisssaoudi8383-coder.github.io/mailcleaner');
   const authUrl = `https://accounts.google.com/o/oauth2/v2/auth?client_id=${gapi_client_id}&redirect_uri=${redirect}&response_type=token&scope=${scope}&prompt=consent`;
   window.location.href = authUrl;
 }
